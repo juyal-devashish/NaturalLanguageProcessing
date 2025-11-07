@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EECS 595 HW3: GPT Implementation
 
 Welcome to the GPT homework! This directory contains a modular implementation of a GPT-style language model that you'll build step by step. The code is organized into three main files to help you learn each component systematically.
@@ -606,3 +607,10 @@ Your implementation is successful when:
 - **Convergence**: Check learning rate and warmup
 
 Good luck with your implementation! Remember to test each component thoroughly before moving to the next one.
+=======
+# NLP Class – Homeworks & Projects
+
+This repository contains my **assignments and projects** for the NLP course.
+It includes implementations of core algorithms, experiments with machine learning models.
+
+>>>>>>> ae812474303eafc28b47a4c8318df9a96b564c37
